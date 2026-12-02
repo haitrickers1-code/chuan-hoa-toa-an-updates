@@ -1,6 +1,6 @@
 {
   "version": "1.5.1",
-  "notes": "- Kiểm tra cập nhật tự động khi mở tool và cho phép cập nhật ngay hoặc hủy.\n- Thêm thông báo xuất thành công kèm nút mở thư mục xuất.\n- Lưu và đồng bộ tiến trình vào thư mục làm việc để mang sang máy khác.",
+  "notes": "- Kiểm tra cập nhật tự động khi mở tool và cho phép cập nhật ngay hoặc hủy.\n- Tự động tải gói .zip đầy đủ, giải nén và chép toàn bộ file/thư mục mới vào thư mục cài đặt.\n- Thêm thông báo xuất thành công kèm nút mở thư mục xuất.\n- Lưu và đồng bộ tiến trình vào thư mục làm việc để mang sang máy khác.",
   "exe_url": "https://github.com/haitrickers1-code/chuan-hoa-toa-an-updates/releases/download/v1.5.1/ChuanHoaToaAn-Lite.exe",
-  "zip_url": "https://github.com/haitrickers1-code/chuan-hoa-toa-an-updates/releases/tag/v1.5.1"
+  "zip_url": "https://github.com/haitrickers1-code/chuan-hoa-toa-an-updates/releases/download/v1.5.1/ChuanHoaToaAn-Lite-Windows-x64.zip"
 }
