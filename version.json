@@ -1,6 +1,6 @@
 {
-  "version": "1.5.9",
-  "notes": "- Dùng PP-OCRv6 Tiny fine-tune tiếng Việt (98.5%) cho toàn hệ thống ở 150 DPI (Tầng 1 & Tầng 2).\n- Thêm chế độ Dân sự và hộp thoại chọn loại đoạn mới theo từng tab.\n- Thêm tab Cài đặt số luồng, 7 bộ theme giao diện rõ nét và xuất PDF/A-1b.\n- Tự động tải trọn gói .zip khi cập nhật để nhận đủ file/thư mục mới.",
-  "exe_url": "https://github.com/haitrickers1-code/chuan-hoa-toa-an-updates/releases/download/v1.5.9/ChuanHoaToaAn-Lite.exe",
-  "zip_url": "https://github.com/haitrickers1-code/chuan-hoa-toa-an-updates/releases/download/v1.5.9/ChuanHoaToaAn-Lite-Windows-x64.zip"
+  "version": "1.6.0",
+  "notes": "- Thêm nút Quét lại file (từng hồ sơ & hàng loạt đã chọn).\n- Bắt buộc tên thư mục xuất tuân thủ quy tắc đặt tên chuẩn (BA/QD.Số.Năm.Loại.Tên, tự bỏ dấu & cảnh báo nếu sai).\n- Dùng PP-OCRv6 Tiny fine-tune tiếng Việt (98.5%) ở 150 DPI cho cả Tầng 1 & Tầng 2.",
+  "exe_url": "https://github.com/haitrickers1-code/chuan-hoa-toa-an-updates/releases/download/v1.6.0/ChuanHoaToaAn-Lite.exe",
+  "zip_url": "https://github.com/haitrickers1-code/chuan-hoa-toa-an-updates/releases/download/v1.6.0/ChuanHoaToaAn-Lite-Windows-x64.zip"
 }
