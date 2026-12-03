@@ -1,1 +1,6 @@
-{"notes":"Kiểm tra trang ưu tiên trang thuộc đoạn; bật xem toàn bộ trang ngoài đoạn sau khi cuộn; preview 50 DPI tải theo lô nhanh hơn; trạng thái Xóa khỏi đoạn/GTK rõ ràng.","zip_url":"https://github.com/haitrickers1-code/chuan-hoa-toa-an-updates/releases/download/v1.5.8/ChuanHoaToaAn-Lite-Update-v1.5.8.zip","version":"1.5.8","exe_url":"https://github.com/haitrickers1-code/chuan-hoa-toa-an-updates/releases/download/v1.5.8/ChuanHoaToaAn-Lite.exe"}
+{
+  "version": "1.5.9",
+  "notes": "- Dùng PP-OCRv6 Tiny fine-tune tiếng Việt (98.5%) cho toàn hệ thống ở 150 DPI (Tầng 1 & Tầng 2).\n- Thêm chế độ Dân sự và hộp thoại chọn loại đoạn mới theo từng tab.\n- Thêm tab Cài đặt số luồng, 7 bộ theme giao diện rõ nét và xuất PDF/A-1b.\n- Tự động tải trọn gói .zip khi cập nhật để nhận đủ file/thư mục mới.",
+  "exe_url": "https://github.com/haitrickers1-code/chuan-hoa-toa-an-updates/releases/download/v1.5.9/ChuanHoaToaAn-Lite.exe",
+  "zip_url": "https://github.com/haitrickers1-code/chuan-hoa-toa-an-updates/releases/download/v1.5.9/ChuanHoaToaAn-Lite-Windows-x64.zip"
+}
