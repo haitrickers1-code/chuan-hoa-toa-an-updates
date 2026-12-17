@@ -1,8 +1,8 @@
 {
-  "version": "1.6.4",
-  "notes": "- Tách bộ theo số viết tay nhận thêm nhiều kiểu chữ số. Số lặp vẫn thuộc cùng bộ, số nhảy bất thường không tự tạo bộ mới.\n- Chế độ biểu mẫu tìm bảng lớn theo hình dạng và diện tích trên trang.\n- Bổ sung thao tác sửa mốc, hoàn tác và làm lại khi đối chiếu các bộ.\n- Cải thiện bố cục xem trước và cảnh báo khi kết quả OCR vùng chưa thống nhất.",
-  "zip_url": "https://github.com/haitrickers1-code/chuan-hoa-toa-an-updates/releases/download/v1.6.4/ChuanHoaToaAn-Lite-Windows-x64-v1.6.4.zip",
-  "zip_sha256": "4ebea586d41c0ec8c9c9301c74d184fe38ba375e7b2d8bb3419cf60b45913be2",
-  "exe_url": "https://github.com/haitrickers1-code/chuan-hoa-toa-an-updates/releases/download/v1.6.4/ChuanHoaToaAn-Lite.exe",
-  "exe_sha256": "3dc4713d4953c8c8a792cd8fca744503e3012b6d4fdab4a5471d548de3a4af8f"
+  "version": "1.6.5",
+  "notes": "- Trong Tách bộ → Số viết tay, chọn Theo thứ tự hoặc Không theo thứ tự.\n- Theo thứ tự là lựa chọn mặc định. Chỉ mở bộ tiếp theo khi số tăng đúng 1.\n- Không theo thứ tự nhận cả số trùng, số nhảy cóc và nét chì ở góc trên trái hoặc phải, phía trên dòng chữ đầu tiên.\n- Mốc chưa đọc rõ số được đánh dấu trong mục Cần xem. Đổi chế độ vẫn giữ mốc đang xem và tránh lưu nhầm kết quả.",
+  "zip_url": "https://github.com/haitrickers1-code/chuan-hoa-toa-an-updates/releases/download/v1.6.5/ChuanHoaToaAn-Lite-Windows-x64-v1.6.5.zip",
+  "zip_sha256": "84d099989a71e3776de43831323dd564a712fde11d3d752d2611959402f0db94",
+  "exe_url": "https://github.com/haitrickers1-code/chuan-hoa-toa-an-updates/releases/download/v1.6.5/ChuanHoaToaAn-Lite.exe",
+  "exe_sha256": "be6b83d36e8a9fe8ad967024c4fc0e851f456ca6e45ae44391fba14d17ac8834"
 }
